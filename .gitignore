@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build and distribution output
+build/
+dist/
+*.egg-info/
+
+# Logs and runtime data
+*.log
+*.pid
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
